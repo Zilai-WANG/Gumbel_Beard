@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Logs and experiment tracking
+logs/
+*.log
+*.log.gz
+wandb/
+
+# Model weights, checkpoints, and data
+models/
+data/
+*.pt
+*.bin
+*.safetensors
+checkpoints/
+debug/
+*-BESTRQ_distill*/
+
+# Editor / OS cruft
+.vscode/
+.idea/
+.DS_Store
