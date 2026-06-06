@@ -229,6 +229,6 @@ adaptation); please also cite the original BEARD paper.
 
 ## Acknowledgements
 
-Gumbel-BEARD extends the BEARD self-supervised adaptation objective and uses the
+Gumbel-BEARD extends the [BEARD](https://arxiv.org/abs/2510.24570) which uses the
 [BEST-RQ](https://arxiv.org/abs/2202.01855) quantiser and OpenAI's
 [Whisper](https://github.com/openai/whisper) encoder.
